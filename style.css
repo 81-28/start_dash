@@ -1,0 +1,107 @@
+body {
+    background-color: #efefef;
+}
+
+header{
+    display: flex;
+}
+header div{
+    padding: 0.5em;
+}
+.d_H{
+    width: 50%;
+    border-right: 1px solid #1f1f1f;
+    text-align: center;
+}
+.d_N{
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.notion{
+    width: 8em;
+    height: 3.5em;
+    border-radius: 1em;
+    border: 1px solid #1f1f1f;
+    text-align: center;
+}
+.notion .n{
+    border-radius: 0.5em;
+    border: 1px solid #1f1f1f;
+    background-color: #efefef;
+}
+.G_true{
+    background-color: #0f0fff;
+}
+.G_false{
+    background-color: #0f0f6f;
+}
+.D_true{
+    background-color: #00df00;
+}
+.D_false{
+    background-color: #004f00;
+}
+
+main{
+    display: flex;
+    border-top: 1px solid #1f1f1f;
+}
+main div{
+    padding: 1em;
+}
+.d_0{
+    width: 40%;
+}
+.d_BB{
+    width: 9em;
+    height: 9em;
+    margin: auto;
+    border-radius: 1em;
+    background-color: #1f1f1f;
+}
+.d_B{
+    width: 7em;
+    height: 3em;
+    margin: 2em 0;
+    display: flex;
+    justify-content: center;
+}
+.button{
+    width: 6em;
+    height: 6em;
+    margin: -3.5em -3em;
+    border-radius: 0.5em;
+    background-color: var(--buttonColor, #efefef);
+}
+#pie{
+    width: 5.8em;
+    height: 5.8em;
+    margin: -0.9em;
+    border-radius: 50%;
+    background: conic-gradient(#ff0f0f 0% var(--percent, 60%), transparent var(--percent, 60%) 100%);
+}
+.navi{
+    width: 9em;
+    margin: 1em;
+    margin: 1em auto;
+    border-radius: 1em;
+    border: 1px solid #1f1f1f;
+    display: flex;
+    justify-content: center;
+}
+.navi div{
+    margin: -0.5em;
+    padding: 0.5em;
+}
+.navi p{
+    font-size: x-small;
+}
+.d_1{
+    width: 25%;
+    border-left: 1px solid #1f1f1f;
+    border-right: 1px dashed #1f1f1f;
+}
+.d_2{
+    width: 35%;
+}
